@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>築夢營造 - 專業建築工程</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="smooth-scroll">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <i class="fas fa-building text-blue-600 text-3xl mr-3"></i>
+                    <span class="text-2xl font-bold text-gray-800">築夢營造</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-blue-600 font-medium">首頁</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-blue-600 font-medium">關於我們</a>
+                    <a href="#services" class="nav-link text-gray-700 hover:text-blue-600 font-medium">服務項目</a>
+                    <a href="#projects" class="nav-link text-gray-700 hover:text-blue-600 font-medium">工程實績</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-blue-600 font-medium">聯絡我們</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">首頁</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">關於我們</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">服務項目</a>
+                <a href="#projects" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">工程實績</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">聯絡我們</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070" 
+                 alt="建築工地" 
+                 class="w-full h-full object-cover">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+        
+        <div class="relative z-10 text-center text-white px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 fade-in">打造夢想建築</h1>
+            <p class="text-xl md:text-2xl mb-8 fade-in">專業、品質、創新 - 您值得信賴的營造夥伴</p>
+            <a href="#contact" class="fade-in inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-4 rounded-lg transition duration-300 transform hover:scale-105">
+                立即諮詢
+            </a>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-white text-3xl"></i>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="bg-blue-600 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="fade-in">
+                    <div class="counter" data-target="25">0</div>
+                    <p class="text-lg mt-2">年經驗</p>
+                </div>
+                <div class="fade-in">
+                    <div class="counter" data-target="300">0</div>
+                    <p class="text-lg mt-2">完成專案</p>
+                </div>
+                <div class="fade-in">
+                    <div class="counter" data-target="150">0</div>
+                    <p class="text-lg mt-2">專業團隊</p>
+                </div>
+                <div class="fade-in">
+                    <div class="counter" data-target="98">0</div>
+                    <p class="text-lg mt-2">客戶滿意度%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">關於我們</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=2076" 
+                         alt="團隊會議" 
+                         class="rounded-lg shadow-2xl">
+                </div>
+                
+                <div class="fade-in">
+                    <h3 class="text-3xl font-bold text-gray-800 mb-6">專業營造 築夢未來</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        築夢營造成立於1998年，擁有超過25年的建築工程經驗。我們致力於提供最高品質的營造服務，
+                        從住宅建築到商業大樓，從公共工程到特殊建築，我們都以專業的態度和創新的技術完成每一個專案。
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        我們的核心價值是「品質第一、安全至上、誠信經營」。透過嚴格的品質管控和完善的安全管理，
+                        我們確保每個工程都能準時完工，並超越客戶的期待。
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-600 text-2xl mr-3"></i>
+                            <span class="text-gray-700">ISO 認證</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-600 text-2xl mr-3"></i>
+                            <span class="text-gray-700">專業執照</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-600 text-2xl mr-3"></i>
+                            <span class="text-gray-700">環保工法</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-blue-600 text-2xl mr-3"></i>
+                            <span class="text-gray-700">創新技術</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">服務項目</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-4"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    提供全方位的營造服務，從規劃設計到施工完成，一站式解決您的建築需求
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="fade-in bg-white p-8 rounded-lg shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="text-blue-600 text-5xl mb-6">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">住宅建築</h3>
+                    <p class="text-gray-600 mb-4">
+                        提供高品質的住宅建築服務，包括透天別墅、集合住宅等，打造舒適安全的居住空間。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>別墅興建</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>公寓大樓</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>室內裝修</li>
+                    </ul>
+                </div>
+                
+                <div class="fade-in bg-white p-8 rounded-lg shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="text-blue-600 text-5xl mb-6">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">商業建築</h3>
+                    <p class="text-gray-600 mb-4">
+                        專業承攬各類商業建築工程，包括辦公大樓、商場、飯店等大型建築專案。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>辦公大樓</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>購物中心</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>觀光飯店</li>
+                    </ul>
+                </div>
+                
+                <div class="fade-in bg-white p-8 rounded-lg shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="text-blue-600 text-5xl mb-6">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">公共工程</h3>
+                    <p class="text-gray-600 mb-4">
+                        承接政府及民間公共工程，包括學校、醫院、橋樑等基礎建設專案。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>學校建築</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>醫療設施</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>基礎建設</li>
+                    </ul>
+                </div>
+                
+                <div class="fade-in bg-white p-8 rounded-lg shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="text-blue-600 text-5xl mb-6">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">工程顧問</h3>
+                    <p class="text-gray-600 mb-4">
+                        提供專業的工程顧問服務，協助您從規劃到完工的每個階段。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>工程規劃</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>成本評估</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>品質管控</li>
+                    </ul>
+                </div>
+                
+                <div class="fade-in bg-white p-8 rounded-lg shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="text-blue-600 text-5xl mb-6">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">維護修繕</h3>
+                    <p class="text-gray-600 mb-4">
+                        提供建築物維護及修繕服務，延長建築物使用壽命，維持最佳狀態。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>定期維護</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>結構補強</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>翻新改建</li>
+                    </ul>
+                </div>
+                
+                <div class="fade-in bg-white p-8 rounded-lg shadow-lg hover:shadow-2xl transition duration-300">
+                    <div class="text-blue-600 text-5xl mb-6">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">綠建築工程</h3>
+                    <p class="text-gray-600 mb-4">
+                        推廣環保節能的綠建築工法，為地球永續發展盡一份心力。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>節能設計</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>環保材料</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i>智慧建築</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">工程實績</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-4"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    精選代表性專案，展現我們的專業能力與豐富經驗
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="fade-in project-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070" 
+                         alt="商業大樓" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">台北信義商業大樓</h3>
+                        <p class="text-gray-600 mb-4">地上25層商辦大樓，總樓地板面積15,000坪</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-blue-600 font-semibold">商業建築</span>
+                            <span class="text-sm text-gray-500">2022年完工</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in project-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=2070" 
+                         alt="住宅建築" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">新竹科技園區住宅</h3>
+                        <p class="text-gray-600 mb-4">地上15層集合住宅，共120戶高級住宅</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-blue-600 font-semibold">住宅建築</span>
+                            <span class="text-sm text-gray-500">2023年完工</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in project-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=2074" 
+                         alt="現代建築" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">台中國際會展中心</h3>
+                        <p class="text-gray-600 mb-4">大型會展場館，採用鋼骨結構與玻璃帷幕</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-blue-600 font-semibold">公共工程</span>
+                            <span class="text-sm text-gray-500">2021年完工</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in project-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?q=80&w=2096" 
+                         alt="豪宅" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">陽明山景觀別墅</h3>
+                        <p class="text-gray-600 mb-4">獨棟豪華別墅，結合自然景觀與現代設計</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-blue-600 font-semibold">住宅建築</span>
+                            <span class="text-sm text-gray-500">2023年完工</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in project-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2070" 
+                         alt="現代住宅" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">桃園青埔綠建築</h3>
+                        <p class="text-gray-600 mb-4">智慧綠建築社區，榮獲鑽石級綠建築標章</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-blue-600 font-semibold">綠建築</span>
+                            <span class="text-sm text-gray-500">2022年完工</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in project-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?q=80&w=2074" 
+                         alt="工業建築" 
+                         class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">南科智慧工廠</h3>
+                        <p class="text-gray-600 mb-4">高科技廠房，配備先進智慧化管理系統</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-blue-600 font-semibold">工業建築</span>
+                            <span class="text-sm text-gray-500">2021年完工</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">聯絡我們</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mb-4"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    有任何問題或需求，歡迎隨時與我們聯繫，我們將竭誠為您服務
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">聯絡資訊</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt text-blue-600 text-2xl"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-lg font-semibold text-gray-800">地址</h4>
+                                    <p class="text-gray-600">台北市信義區信義路五段7號35樓</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-phone text-blue-600 text-2xl"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-lg font-semibold text-gray-800">電話</h4>
+                                    <p class="text-gray-600">(02) 2345-6789</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-envelope text-blue-600 text-2xl"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-lg font-semibold text-gray-800">電子郵件</h4>
+                                    <p class="text-gray-600">info@dreamconstruction.com.tw</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-clock text-blue-600 text-2xl"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="text-lg font-semibold text-gray-800">營業時間</h4>
+                                    <p class="text-gray-600">週一至週五 09:00 - 18:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">追蹤我們</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="bg-blue-400 text-white w-12 h-12 rounded-full flex items-center justify-center hover:bg-blue-500 transition">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="bg-red-600 text-white w-12 h-12 rounded-full flex items-center justify-center hover:bg-red-700 transition">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" class="bg-blue-700 text-white w-12 h-12 rounded-full flex items-center justify-center hover:bg-blue-800 transition">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in">
+                    <form id="contact-form" class="bg-gray-50 p-8 rounded-lg shadow-lg">
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-700 font-semibold mb-2">姓名</label>
+                            <input type="text" id="name" name="name" required
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-semibold mb-2">電子郵件</label>
+                            <input type="email" id="email" name="email" required
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="phone" class="block text-gray-700 font-semibold mb-2">聯絡電話</label>
+                            <input type="tel" id="phone" name="phone" required
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="subject" class="block text-gray-700 font-semibold mb-2">主旨</label>
+                            <input type="text" id="subject" name="subject" required
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-semibold mb-2">訊息內容</label>
+                            <textarea id="message" name="message" rows="5" required
+                                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+                        </div>
+                        
+                        <button type="submit" 
+                                class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            送出訊息
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-building text-blue-500 text-3xl mr-3"></i>
+                        <span class="text-2xl font-bold">築夢營造</span>
+                    </div>
+                    <p class="text-gray-400">
+                        專業營造公司，致力於為客戶打造夢想中的建築。
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">快速連結</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">關於我們</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">服務項目</a></li>
+                        <li><a href="#projects" class="text-gray-400 hover:text-white transition">工程實績</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">聯絡我們</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">服務項目</h4>
+                    <ul class="space-y-2">
+                        <li class="text-gray-400">住宅建築</li>
+                        <li class="text-gray-400">商業建築</li>
+                        <li class="text-gray-400">公共工程</li>
+                        <li class="text-gray-400">綠建築工程</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4">聯絡資訊</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>台北市信義區信義路五段7號</li>
+                        <li><i class="fas fa-phone mr-2"></i>(02) 2345-6789</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@dreamconstruction.com.tw</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 築夢營造股份有限公司. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="hidden fixed bottom-8 right-8 bg-blue-600 hover:bg-blue-700 text-white w-12 h-12 rounded-full shadow-lg transition transform hover:scale-110 z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
